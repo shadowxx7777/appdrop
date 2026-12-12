@@ -45,25 +45,6 @@ const appData: AppItem[] = [
     fallbackReleaseUrl: "https://github.com/shadowxx7777/appdrop/releases/download/munasbati-v1.1/munasbati-v1.1.apk",
     screenshots: [],
   },
-  {
-    slug: "talabatbayt",
-    name: "طلبات البيت",
-    shortDescription: "قائمة مشتريات العائلة المشتركة مع إشعارات فورية",
-    description: "إدارة قائمة مشتريات العائلة بين الأجهزة مع مجموعات وروابط دعوة وإشعارات خلفية صوتية.",
-    installNotice: "إذا كانت لديك نسخة أقدم مثبتة، حدّثها فوقها. إذا تعذر التثبيت، احذف النسخة القديمة ثم ثبّت الإصدار الجديد.",
-    icon: "🛒",
-    accent: "#7650b5",
-    platform: "Android",
-    category: "أدوات",
-    version: "1.30",
-    updatedAt: "27 نوفمبر 2026",
-    directDownloadUrl: "/downloads/talabatbayt.apk",
-    downloadUrl: "https://github.com/shadowxx7777/appdrop/releases/download/talabatbayt-v1.30/talabatbayt-v1.30.apk",
-    releaseTagPrefix: "talabatbayt-v",
-    releaseAssetName: "talabatbayt-v1.30.apk",
-    fallbackReleaseUrl: "https://github.com/shadowxx7777/appdrop/releases/download/talabatbayt-v1.30/talabatbayt-v1.30.apk",
-    screenshots: [],
-  },
 ];
 
 export const apps: AppItem[] = appData.map((app) => ({
